@@ -1,0 +1,14 @@
+# Python / Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Large Competition Data (Keep locally, do not commit)
+*.csv
+!submissions/submission.csv
+
+# OS / Editor
+.DS_Store
+Thumbs.db
